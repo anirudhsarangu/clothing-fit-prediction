@@ -1,0 +1,17 @@
+# Dataset (download separately, see README)
+data/*
+!data/.gitkeep
+*.json
+*.json.gz
+
+# Recordings and large media
+*.mov
+*.mp4
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
